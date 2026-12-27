@@ -1,5 +1,7 @@
 # SinglesSlinger Consignment Bridge
 
+![SinglesSlinger + Consignment Bridge](assets/nexus-banner.png)
+
 Stops [Singles Slinger](https://www.nexusmods.com/tcgcardshopsimulator/mods/836) from auto-placing your cards on [Consignment](https://www.nexusmods.com/tcgcardshopsimulator/mods/2182) tables. Consignment tables hold customers' listings, not your singles.
 
 ## Requirements
@@ -72,3 +74,7 @@ You need the .NET SDK (any recent version) and a local install of the game with 
 - BepInEx 5.4.23.2, Unity 6000.0.66 (Mono)
 
 If Singles Slinger renames its coroutines, the bridge logs a warning and leaves that routine unfiltered. It doesn't crash.
+
+## License
+
+[MIT](LICENSE). Singles Slinger and Consignment belong to their own authors. This bridge doesn't include or redistribute any of their code.
